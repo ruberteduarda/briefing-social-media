@@ -1,0 +1,10 @@
+{
+  "name": "briefing-social-media",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Formulario de briefing - Social Media (Trafego Agil)",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
